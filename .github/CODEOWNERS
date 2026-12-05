@@ -1,0 +1,4 @@
+# Every change to this repository needs a review from the owner.
+# Combined with the branch ruleset on `main` ("Require review from Code Owners"),
+# nothing is merged without @houssamHADELAMOUS's approval.
+* @houssamHADELAMOUS

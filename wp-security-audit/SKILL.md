@@ -1,6 +1,11 @@
 ---
 name: wp-security-audit
 description: Full security audit and hardening of a WordPress or WooCommerce site, local (Laragon, XAMPP, LocalWP, Docker) or in production through FTP, FTPS, SFTP, SSH/WP-CLI or the hosting panel. Finds user enumeration, public backups, info leaks, weak admin logins, XML-RPC brute force, exposed REST/AI/MCP endpoints, PHP in uploads, malware/backdoors/nulled plugins (checksum verification), known CVEs in core/plugins/themes, closed or abandoned plugins, wp-config and server misconfiguration, checkout spam and card testing, and SQLi/XSS/CSRF/privilege-escalation bugs in custom code. Then writes a prioritized report and deploys a tested hardening kit (mu-plugin, .htaccess/nginx, wp-config). Use this whenever the user wants to audit, secure, harden, pentest or check a WordPress/WooCommerce site, asks "is my WordPress site safe / hacked", mentions wp-admin, wp-config, plugins vulnerabilities, Wordfence findings, fake orders, spam redirects, an unknown admin user, or gives FTP access to a WordPress site, even if they don't say "audit".
+license: MIT (see LICENSE). Copyright (c) 2026 Houssam Hadelamous
+metadata:
+  author: Houssam Hadelamous
+  website: https://hdscoder.com
+  repository: https://github.com/houssamHADELAMOUS/wordpress-security-audit-skill
 ---
 
 # WordPress Security Audit

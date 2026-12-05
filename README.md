@@ -20,6 +20,11 @@
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)](#-requirements)
 [![PHP](https://img.shields.io/badge/PHP-mysqli-777BB4?style=flat-square&logo=php&logoColor=white)](#-requirements)
 [![Zero deps](https://img.shields.io/badge/dependencies-stdlib_only-2EA44F?style=flat-square)](#-requirements)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+
+[![Author](https://img.shields.io/badge/by-Houssam_Hadelamous-0A66C2?style=flat-square)](https://hdscoder.com)
+[![Website](https://img.shields.io/badge/🌐_hdscoder.com-visit-FF5722?style=flat-square)](https://hdscoder.com)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
 <br>
 
@@ -366,11 +371,41 @@ wordpress-security-audit-skill/
 
 ## 🤝 Contributing
 
-Issues and pull requests are welcome: new detection rules, false-positive fixes, host-specific notes.
+Found a missing check or a false positive? **Pull requests are welcome.**
 
-Before opening a PR that changes a scanner rule, run it on:
-- a **clean** WordPress (expect no critical or high findings)
-- a **deliberately broken** copy (expect detection)
+1. Open an issue: **Missing check** or **Bug / false positive**.
+2. Fork the repo and make your change on a branch.
+3. Test it on a clean WordPress (no new critical/high findings) and on a broken copy (the rule fires).
+4. Open a pull request. Every PR is reviewed by the maintainer before it is merged.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for the rules (read-only tools, no exploit code, standard-library Python, keep the author credit).
+
+<br>
+
+## 👤 Author
+
+<table>
+<tr>
+<td>
+
+**Houssam Hadelamous**
+WordPress developer & security
+
+🌐 **[hdscoder.com](https://hdscoder.com)**
+🐙 [@houssamHADELAMOUS](https://github.com/houssamHADELAMOUS)
+
+Need a professional WordPress audit, cleanup or hardening? Get in touch through **[hdscoder.com](https://hdscoder.com)**.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 **Houssam Hadelamous** ([hdscoder.com](https://hdscoder.com)).
+You can use and adapt this skill freely. Keep the copyright notice and author credit in every copy.
 
 <br>
 
@@ -381,5 +416,9 @@ Before opening a PR that changes a scanner rule, run it on:
 **Built for defenders.** Use only on sites you own or are authorized to test.
 
 ⭐ If this skill helped secure your site, consider starring the repo.
+
+<br>
+
+<sub>Crafted with ❤️ by <b>Houssam Hadelamous</b> · <a href="https://hdscoder.com">hdscoder.com</a></sub>
 
 </div>
