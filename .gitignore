@@ -1,0 +1,23 @@
+# Audit workspaces: contain site code, wp-config.php (DB password) and customer data
+wp-audits/
+audit/
+mirror/
+manifest.json
+findings/
+triage.json
+report.md
+
+# Credentials and keys
+*.ini
+.env
+.env.*
+*.pem
+*.key
+
+# Python / OS / editors
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
